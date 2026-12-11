@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **`geos_callback_interfaces.yaml`**: the GEOS callback registration file (callback contracts for MAPL3), kept next to the field dictionary and installed by MAPL to `etc/`. It has no interfaces yet. README section "Callback registration file" describes it. See [GEOS-ESM/MAPL#5600](https://github.com/GEOS-ESM/MAPL/issues/5600).
+
 ---
 
 ## [0.2.1] - 2026-03-28

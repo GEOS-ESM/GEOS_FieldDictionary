@@ -291,6 +291,21 @@ See [`docs/schema-rfc-v0.2.0.md`](docs/schema-rfc-v0.2.0.md) for full migration 
 
 ---
 
+## Callback registration file
+
+`geos_callback_interfaces.yaml` holds the callback interfaces (contracts) that GEOS components may use with MAPL3 callbacks. It is a separate file with its own format, not part of the field dictionary. Callback experts own it; scientists own the field entries.
+
+MAPL installs it to `etc/` next to `geos_field_dictionary.yaml`. A run names it in the `mapl:` section of its configuration:
+
+```yaml
+mapl:
+  callback_interfaces: <install>/etc/geos_callback_interfaces.yaml
+```
+
+or copies or links it into the run directory as `callback_interfaces.yaml`. The format and the load errors are described in the MAPL user guide page on the callback registration file (`docs/user_guide/docs/callback_registration_file.md` in [MAPL](https://github.com/GEOS-ESM/MAPL)). The file has no interfaces yet. See [GEOS-ESM/MAPL#5600](https://github.com/GEOS-ESM/MAPL/issues/5600).
+
+---
+
 ## Related
 
 - [MAPL](https://github.com/GEOS-ESM/MAPL) — The GEOS model framework that reads this dictionary

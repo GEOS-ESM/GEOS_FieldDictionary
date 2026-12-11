@@ -1,0 +1,21 @@
+# GEOS callback registration file: the callback interfaces (contracts)
+# that GEOS components may use. MAPL installs this file to etc/; a run
+# names it in the mapl: section of its configuration,
+#
+#   mapl:
+#     callback_interfaces: <install>/etc/geos_callback_interfaces.yaml
+#
+# or copies or links it into the run directory as callback_interfaces.yaml.
+#
+# Each top-level key is one interface name (no "/"); its value is one
+# interface entry. The format, an example and the load errors are in
+# the MAPL user guide (docs/user_guide/docs/callback_registration_file.md
+# in the MAPL repository). Callback experts own this file; it is kept
+# apart from geos_field_dictionary.yaml, whose entries scientists own.
+#
+# A duplicate *scalar* key within one entry (e.g. a second "version:"
+# line) is not detected: the first occurrence wins. Keep every key unique
+# within an entry.
+#
+# No interfaces are registered yet.
+{}
